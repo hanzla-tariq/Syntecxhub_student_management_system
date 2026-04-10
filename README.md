@@ -1,0 +1,1 @@
+# Syntecxhub_student_management_system
